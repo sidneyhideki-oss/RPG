@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101b2d">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101b2d" />
     <title>Maré Lendas — RPG de mesa</title>
-    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
     <div class="ambient ambient-one" aria-hidden="true"></div>
@@ -19,35 +19,86 @@
         </a>
         <div class="story-copy">
           <p class="eyebrow">UMA AVENTURA FEITA PELA SUA TRIPULAÇÃO</p>
-          <h1>O horizonte<br>é só o começo.</h1>
-          <p>Crie seu personagem, reúna aliados e escreva uma história original pelos mares desconhecidos.</p>
+          <h1>O horizonte<br />é só o começo.</h1>
+          <p>
+            Crie seu personagem, reúna aliados e escreva uma história original
+            pelos mares desconhecidos.
+          </p>
         </div>
-        <div class="story-note"><span>✦</span> Sua próxima lenda começa com uma rolagem.</div>
+        <div class="story-note">
+          <span>✦</span> Sua próxima lenda começa com uma rolagem.
+        </div>
       </section>
 
       <section class="auth-card card">
         <p class="eyebrow">BEM-VINDO A BORDO</p>
         <h2 id="authTitle">Entrar na tripulação</h2>
-        <p class="muted" id="authSubtitle">Entre com sua conta para continuar sua aventura.</p>
+        <p class="muted" id="authSubtitle">
+          Entre com sua conta para continuar sua aventura.
+        </p>
         <div class="auth-tabs" role="tablist" aria-label="Acesso">
-          <button class="auth-tab active" id="loginTab" type="button" role="tab" aria-selected="true">Entrar</button>
-          <button class="auth-tab" id="registerTab" type="button" role="tab" aria-selected="false">Criar conta</button>
+          <button
+            class="auth-tab active"
+            id="loginTab"
+            type="button"
+            role="tab"
+            aria-selected="true"
+          >
+            Entrar
+          </button>
+          <button
+            class="auth-tab"
+            id="registerTab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+          >
+            Criar conta
+          </button>
         </div>
         <form id="authForm">
           <label for="username">Nome de jogador</label>
-          <input id="username" name="username" autocomplete="username" minlength="1" maxlength="30" required>
+          <input
+            id="username"
+            name="username"
+            autocomplete="username"
+            minlength="1"
+            maxlength="30"
+            required
+          />
           <label for="password">Senha</label>
-          <input id="password" name="password" type="password" autocomplete="current-password" minlength="5" maxlength="128" required>
-          <p class="field-hint" id="passwordHint">Use uma senha com pelo menos 5 caracteres.</p>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            minlength="5"
+            maxlength="128"
+            required
+          />
+          <p class="field-hint" id="passwordHint">
+            Use uma senha com pelo menos 5 caracteres.
+          </p>
           <label class="remember-row" for="rememberMe">
-            <input id="rememberMe" type="checkbox">
+            <input id="rememberMe" type="checkbox" />
             <span>Manter conectado neste dispositivo</span>
           </label>
-          <p class="remember-hint">Guarda sua sessão, não a senha. Evite em computadores compartilhados.</p>
-          <button class="button button-primary button-wide" id="authSubmit" type="submit">Entrar</button>
+          <p class="remember-hint">
+            Guarda sua sessão, não a senha. Evite em computadores
+            compartilhados.
+          </p>
+          <button
+            class="button button-primary button-wide"
+            id="authSubmit"
+            type="submit"
+          >
+            Entrar
+          </button>
           <p class="form-error" id="authError" role="alert" hidden></p>
         </form>
-        <p class="auth-footnote">Cada jogador tem sua própria ficha e seus próprios itens privados.</p>
+        <p class="auth-footnote">
+          Cada jogador tem sua própria ficha e seus próprios itens privados.
+        </p>
       </section>
     </main>
 
@@ -58,10 +109,26 @@
           <span>MARÉS <i></i> LENDAS</span>
         </a>
         <div class="topbar-right">
-          <span class="connection"><span class="connection-dot"></span><span id="connectionText">conectando ao convés</span></span>
-          <span class="user-chip"><span class="user-avatar" id="avatarInitial">?</span><span id="currentUsername">Jogador</span></span>
-          <button class="button button-quiet" id="openMaster" type="button">Área do mestre</button>
-          <button class="icon-button" id="logoutButton" type="button" aria-label="Sair da conta" title="Sair">↗</button>
+          <span class="connection"
+            ><span class="connection-dot"></span
+            ><span id="connectionText">conectando ao convés</span></span
+          >
+          <span class="user-chip"
+            ><span class="user-avatar" id="avatarInitial">?</span
+            ><span id="currentUsername">Jogador</span></span
+          >
+          <button class="button button-quiet" id="openMaster" type="button">
+            Área do mestre
+          </button>
+          <button
+            class="icon-button"
+            id="logoutButton"
+            type="button"
+            aria-label="Sair da conta"
+            title="Sair"
+          >
+            ↗
+          </button>
         </div>
       </header>
 
@@ -70,7 +137,10 @@
           <p class="eyebrow">DIÁRIO DE BORDO</p>
           <h1>Uma tripulação, muitas histórias.</h1>
         </div>
-        <p class="welcome-copy">Role os dados, converse com o grupo e descubra o que existe além do mapa.</p>
+        <p class="welcome-copy">
+          Role os dados, converse com o grupo e descubra o que existe além do
+          mapa.
+        </p>
       </section>
 
       <div class="game-layout">
@@ -85,11 +155,23 @@
             </div>
 
             <div id="setupStep" class="setup-step">
-              <div class="roll-orb roll-orb-large"><span id="setupDieValue">20</span><small>D20</small></div>
+              <div class="roll-orb roll-orb-large">
+                <span id="setupDieValue">20</span><small>D20</small>
+              </div>
               <h3 id="setupTitle">Seu primeiro giro</h3>
-              <p id="setupDescription" class="muted">Gire seu D20 uma única vez para abrir a criação da ficha.</p>
-              <button class="button button-primary button-wide" id="setupRollButton" type="button">Girar D20 de criação</button>
-              <p class="field-hint">Este giro é único e fica registrado nesta conta.</p>
+              <p id="setupDescription" class="muted">
+                Gire seu D20 uma única vez para abrir a criação da ficha.
+              </p>
+              <button
+                class="button button-primary button-wide"
+                id="setupRollButton"
+                type="button"
+              >
+                Girar D20 de criação
+              </button>
+              <p class="field-hint">
+                Este giro é único e fica registrado nesta conta.
+              </p>
               <div id="attributeSetup" class="attribute-setup" hidden>
                 <p class="eyebrow">ROLETA DE ATRIBUTOS · UMA VEZ CADA</p>
                 <div class="attribute-rolls" id="attributeRolls"></div>
@@ -99,30 +181,70 @@
             <div id="sheetView" hidden>
               <div class="character-heading">
                 <div class="character-medallion" id="characterMedallion">✦</div>
-                <div><h3 id="sheetCharacterName"></h3><p id="sheetIdentity" class="muted"></p></div>
+                <div>
+                  <h3 id="sheetCharacterName"></h3>
+                  <p id="sheetIdentity" class="muted"></p>
+                </div>
               </div>
               <div class="stat-grid" id="sheetStats"></div>
               <div class="sheet-facts">
                 <div><span>Fruta</span><strong id="sheetFruit"></strong></div>
                 <div><span>Estilo</span><strong id="sheetStyle"></strong></div>
-                <div><span>Função no barco</span><strong id="sheetRole"></strong></div>
+                <div>
+                  <span>Função no barco</span><strong id="sheetRole"></strong>
+                </div>
               </div>
-              <div class="sheet-story"><span>HISTÓRIA</span><p id="sheetHistory"></p></div>
-              <div class="sheet-story"><span>OBJETIVO</span><p id="sheetObjective"></p></div>
-              <div class="mastery-row">
-                <div class="mastery-heading"><span>Determinação</span><strong id="masteryDetermination">0 / 6</strong></div>
-                <button class="button button-small button-outline" data-mastery="determination" type="button">Girar D6</button>
+              <div class="sheet-story">
+                <span>HISTÓRIA</span>
+                <p id="sheetHistory"></p>
+              </div>
+              <div class="sheet-story">
+                <span>OBJETIVO</span>
+                <p id="sheetObjective"></p>
               </div>
               <div class="mastery-row">
-                <div class="mastery-heading"><span>Percepção</span><strong id="masteryPerception">0 / 6</strong></div>
-                <button class="button button-small button-outline" data-mastery="perception" type="button">Girar D6</button>
+                <div class="mastery-heading">
+                  <span>Determinação</span
+                  ><strong id="masteryDetermination">0 / 6</strong>
+                </div>
+                <button
+                  class="button button-small button-outline"
+                  data-mastery="determination"
+                  type="button"
+                >
+                  Girar D6
+                </button>
+              </div>
+              <div class="mastery-row">
+                <div class="mastery-heading">
+                  <span>Percepção</span
+                  ><strong id="masteryPerception">0 / 6</strong>
+                </div>
+                <button
+                  class="button button-small button-outline"
+                  data-mastery="perception"
+                  type="button"
+                >
+                  Girar D6
+                </button>
               </div>
               <div class="private-box">
-                <div class="private-heading"><span>🔒 Inventário privado</span><small>só você e o mestre veem</small></div>
+                <div class="private-heading">
+                  <span>🔒 Inventário privado</span
+                  ><small>só você e o mestre veem</small>
+                </div>
                 <p class="private-inventory" id="privateInventory"></p>
-                <strong class="gold-value"><span id="privateGold">0</span> <small>ouro</small></strong>
+                <strong class="gold-value"
+                  ><span id="privateGold">0</span> <small>ouro</small></strong
+                >
               </div>
-              <button class="button button-outline button-wide" id="editSheetButton" type="button">Editar minha ficha</button>
+              <button
+                class="button button-outline button-wide"
+                id="editSheetButton"
+                type="button"
+              >
+                Editar minha ficha
+              </button>
               <div class="attack-section">
                 <p class="eyebrow">TÉCNICAS DE COMBATE</p>
                 <div id="attackList" class="attack-list"></div>
@@ -130,25 +252,80 @@
             </div>
 
             <form id="characterForm" class="character-form" hidden>
-              <div class="form-title-row"><h3 id="characterFormTitle">Montar ficha</h3><button class="text-button" id="cancelSheetEdit" type="button">Cancelar</button></div>
+              <div class="form-title-row">
+                <h3 id="characterFormTitle">Montar ficha</h3>
+                <button class="text-button" id="cancelSheetEdit" type="button">
+                  Cancelar
+                </button>
+              </div>
               <label for="characterName">Nome do personagem</label>
-              <input id="characterName" name="characterName" maxlength="50" required>
+              <input
+                id="characterName"
+                name="characterName"
+                maxlength="50"
+                required
+              />
               <label for="race">Raça</label>
-              <input id="race" name="race" maxlength="40" placeholder="Ex.: humano, povo-fera, gigante..." required>
+              <input
+                id="race"
+                name="race"
+                maxlength="40"
+                placeholder="Ex.: humano, povo-fera, gigante..."
+                required
+              />
               <label for="combatStyle">Classe / estilo de luta</label>
-              <input id="combatStyle" name="combatStyle" maxlength="80" placeholder="Ex.: espadachim, navegador..." required>
+              <input
+                id="combatStyle"
+                name="combatStyle"
+                maxlength="80"
+                placeholder="Ex.: espadachim, navegador..."
+                required
+              />
               <label for="crewRole">Função no barco</label>
-              <input id="crewRole" name="crewRole" maxlength="50" placeholder="Ex.: capitão, médico..." required>
+              <input
+                id="crewRole"
+                name="crewRole"
+                maxlength="50"
+                placeholder="Ex.: capitão, médico..."
+                required
+              />
               <label for="history">História</label>
-              <textarea id="history" name="history" rows="3" maxlength="1500" placeholder="De onde veio? O que deixou para trás?"></textarea>
+              <textarea
+                id="history"
+                name="history"
+                rows="3"
+                maxlength="1500"
+                placeholder="De onde veio? O que deixou para trás?"
+              ></textarea>
               <label for="objective">Objetivo</label>
-              <textarea id="objective" name="objective" rows="2" maxlength="500" placeholder="O que deseja encontrar ou conquistar?"></textarea>
-              <label class="check-row" for="fruit"><input id="fruit" name="fruit" type="checkbox"><span>Possui uma fruta especial?</span></label>
-              <div id="fruitNameGroup" hidden><label for="fruitName">Nome da fruta</label><input id="fruitName" name="fruitName" maxlength="80"></div>
-              <div class="attack-form-heading"><span>Seus cinco ataques</span><small>Nome e descrição</small></div>
+              <textarea
+                id="objective"
+                name="objective"
+                rows="2"
+                maxlength="500"
+                placeholder="O que deseja encontrar ou conquistar?"
+              ></textarea>
+              <label class="check-row" for="fruit"
+                ><input id="fruit" name="fruit" type="checkbox" /><span
+                  >Possui uma fruta especial?</span
+                ></label
+              >
+              <div id="fruitNameGroup" hidden>
+                <label for="fruitName">Nome da fruta</label
+                ><input id="fruitName" name="fruitName" maxlength="80" />
+              </div>
+              <div class="attack-form-heading">
+                <span>Seus cinco ataques</span><small>Nome e descrição</small>
+              </div>
               <div id="attackFields"></div>
               <p class="form-error" id="characterError" role="alert" hidden></p>
-              <button class="button button-primary button-wide" id="saveCharacterButton" type="submit">Criar ficha</button>
+              <button
+                class="button button-primary button-wide"
+                id="saveCharacterButton"
+                type="submit"
+              >
+                Criar ficha
+              </button>
             </form>
           </section>
         </aside>
@@ -156,49 +333,99 @@
         <section class="main-column">
           <section class="card dice-card">
             <div class="section-heading">
-              <div><p class="eyebrow">SORTE E DESTINO</p><h2>Dados da tripulação</h2></div>
-              <span class="tiny-note">Use no chat: <code>/roll 1d20</code></span>
+              <div>
+                <p class="eyebrow">SORTE E DESTINO</p>
+                <h2>Dados da tripulação</h2>
+              </div>
+              <span class="tiny-note"
+                >Use no chat: <code>/roll 1d20</code></span
+              >
             </div>
             <div class="dice-row">
-              <button class="die-button" data-die="4" type="button" disabled><span class="die die-d4">D4</span><span>D4</span><small>desbloqueia após D20</small></button>
-              <button class="die-button" data-die="6" type="button" disabled><span class="die die-d6">D6</span><span>D6</span><small>desbloqueia após D20</small></button>
-              <button class="die-button" data-die="20" type="button"><span class="die die-d20">D20</span><span>D20</span><small>rolagens livres no chat</small></button>
+              <button class="die-button" data-die="4" type="button" disabled>
+                <span class="die die-d4">D4</span><span>D4</span
+                ><small>desbloqueia após D20</small>
+              </button>
+              <button class="die-button" data-die="6" type="button" disabled>
+                <span class="die die-d6">D6</span><span>D6</span
+                ><small>desbloqueia após D20</small>
+              </button>
+              <button class="die-button" data-die="20" type="button">
+                <span class="die die-d20">D20</span><span>D20</span
+                ><small>rolagens livres no chat</small>
+              </button>
             </div>
-            <div id="lastRoll" class="last-roll" aria-live="polite"><span>✦</span> Aguardando a próxima rolagem</div>
+            <div id="lastRoll" class="last-roll" aria-live="polite">
+              <span>✦</span> Aguardando a próxima rolagem
+            </div>
           </section>
 
           <section class="card crew-card">
             <div class="section-heading">
-              <div><p class="eyebrow">QUEM NAVEGA COM VOCÊ</p><h2>Fichas da tripulação</h2></div>
+              <div>
+                <p class="eyebrow">QUEM NAVEGA COM VOCÊ</p>
+                <h2>Fichas da tripulação</h2>
+              </div>
               <span class="crew-count" id="crewCount">0 jogadores</span>
             </div>
             <div id="crewGrid" class="crew-grid">
-              <div class="empty-state"><span>⌁</span><p>Ainda não há personagens no convés.</p><small>A primeira ficha aparecerá aqui.</small></div>
+              <div class="empty-state">
+                <span>⌁</span>
+                <p>Ainda não há personagens no convés.</p>
+                <small>A primeira ficha aparecerá aqui.</small>
+              </div>
             </div>
           </section>
 
           <section class="card gallery-card">
             <div class="section-heading">
-              <div><p class="eyebrow">MEMÓRIAS ILUSTRADAS</p><h2>Galeria da aventura</h2></div>
+              <div>
+                <p class="eyebrow">MEMÓRIAS ILUSTRADAS</p>
+                <h2>Galeria da aventura</h2>
+              </div>
               <span class="tiny-note">Imagens compartilhadas pelo mestre</span>
             </div>
-            <div id="imageGallery" class="image-gallery"><p class="muted">Nenhuma imagem foi criada ainda.</p></div>
+            <div id="imageGallery" class="image-gallery">
+              <p class="muted">Nenhuma imagem foi criada ainda.</p>
+            </div>
           </section>
         </section>
 
         <aside class="chat-column">
           <section class="card chat-card">
             <div class="chat-heading">
-              <div><p class="eyebrow">AO VIVO</p><h2>Conversa do convés</h2></div>
+              <div>
+                <p class="eyebrow">AO VIVO</p>
+                <h2>Conversa do convés</h2>
+              </div>
               <span class="live-pill"><i></i> LIVE</span>
             </div>
             <div id="chatMessages" class="chat-messages" aria-live="polite">
-              <div class="empty-state chat-empty"><span>✦</span><p>O convés está em silêncio.</p><small>Comece a conversa com sua tripulação.</small></div>
+              <div class="empty-state chat-empty">
+                <span>✦</span>
+                <p>O convés está em silêncio.</p>
+                <small>Comece a conversa com sua tripulação.</small>
+              </div>
             </div>
-            <p class="chat-help">Comandos: <code>/roll 1d4</code>, <code>/roll 1d6</code> ou <code>/roll 1d20</code></p>
+            <p class="chat-help">
+              Comandos: <code>/roll 1d4</code>, <code>/roll 1d6</code> ou
+              <code>/roll 1d20</code>
+            </p>
             <form id="chatForm" class="chat-form">
-              <input id="chatInput" autocomplete="off" maxlength="500" placeholder="Escreva ou role um dado..." aria-label="Mensagem ou comando de rolagem">
-              <button class="send-button" type="submit" aria-label="Enviar mensagem">➤</button>
+              <input
+                id="chatInput"
+                autocomplete="off"
+                maxlength="500"
+                placeholder="Escreva ou role um dado..."
+                aria-label="Mensagem ou comando de rolagem"
+              />
+              <button
+                class="send-button"
+                type="submit"
+                aria-label="Enviar mensagem"
+              >
+                ➤
+              </button>
             </form>
           </section>
         </aside>
@@ -206,20 +433,51 @@
     </main>
 
     <div id="masterModal" class="modal-backdrop" hidden>
-      <section class="modal-card card" role="dialog" aria-modal="true" aria-labelledby="masterTitle">
+      <section
+        class="modal-card card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="masterTitle"
+      >
         <div class="modal-heading">
-          <div><p class="eyebrow">ACESSO RESTRITO</p><h2 id="masterTitle">Área do mestre</h2></div>
-          <button class="icon-button modal-close" id="closeMaster" type="button" aria-label="Voltar à área principal">×</button>
+          <div>
+            <p class="eyebrow">ACESSO RESTRITO</p>
+            <h2 id="masterTitle">Área do mestre</h2>
+          </div>
+          <button
+            class="icon-button modal-close"
+            id="closeMaster"
+            type="button"
+            aria-label="Voltar à área principal"
+          >
+            ×
+          </button>
         </div>
         <div id="masterGate">
-          <p class="muted">Digite a senha mestre para administrar as fichas e criar imagens. Você pode voltar sem informar a senha.</p>
+          <p class="muted">
+            Digite a senha mestre para administrar as fichas e criar imagens.
+            Você pode voltar sem informar a senha.
+          </p>
           <form id="masterForm">
             <label for="masterPassword">Senha do mestre</label>
-            <input id="masterPassword" type="password" autocomplete="current-password" required>
+            <input
+              id="masterPassword"
+              type="password"
+              autocomplete="current-password"
+              required
+            />
             <p class="form-error" id="masterError" role="alert" hidden></p>
             <div class="modal-actions">
-              <button class="button button-outline" id="masterBack" type="button">Voltar</button>
-              <button class="button button-primary" type="submit">Entrar na área do mestre</button>
+              <button
+                class="button button-outline"
+                id="masterBack"
+                type="button"
+              >
+                Voltar
+              </button>
+              <button class="button button-primary" type="submit">
+                Entrar na área do mestre
+              </button>
             </div>
           </form>
         </div>
@@ -228,23 +486,63 @@
             <section class="master-section">
               <p class="eyebrow">GERENCIAR FICHAS</p>
               <label for="masterCharacterSelect">Jogador</label>
-              <select id="masterCharacterSelect"><option value="">Selecione uma ficha</option></select>
-              <p class="field-hint">O inventário e o ouro só são enviados ao próprio jogador e ao mestre.</p>
+              <select id="masterCharacterSelect">
+                <option value="">Selecione uma ficha</option>
+              </select>
+              <p class="field-hint">
+                O inventário e o ouro só são enviados ao próprio jogador e ao
+                mestre.
+              </p>
               <label for="masterCharacterJson">Dados da ficha (JSON)</label>
-              <textarea id="masterCharacterJson" class="json-editor" rows="14" spellcheck="false"></textarea>
-              <p class="form-error" id="masterCharacterError" role="alert" hidden></p>
-              <button class="button button-primary button-wide" id="saveMasterCharacter" type="button">Salvar ficha selecionada</button>
+              <textarea
+                id="masterCharacterJson"
+                class="json-editor"
+                rows="14"
+                spellcheck="false"
+              ></textarea>
+              <p
+                class="form-error"
+                id="masterCharacterError"
+                role="alert"
+                hidden
+              ></p>
+              <button
+                class="button button-primary button-wide"
+                id="saveMasterCharacter"
+                type="button"
+              >
+                Salvar ficha selecionada
+              </button>
             </section>
             <section class="master-section">
               <p class="eyebrow">ESTÚDIO DE IMAGENS</p>
-              <label for="imagePrompt">Descreva uma imagem para a aventura</label>
-              <textarea id="imagePrompt" rows="5" maxlength="1000" placeholder="Descreva uma ilha, um navio ou uma cena original..."></textarea>
-              <p class="field-hint">A geração requer OPENAI_API_KEY configurada no servidor.</p>
+              <label for="imagePrompt"
+                >Descreva uma imagem para a aventura</label
+              >
+              <textarea
+                id="imagePrompt"
+                rows="5"
+                maxlength="1000"
+                placeholder="Descreva uma ilha, um navio ou uma cena original..."
+              ></textarea>
+              <p class="field-hint">
+                A geração requer OPENAI_API_KEY configurada no servidor.
+              </p>
               <p class="form-error" id="imageError" role="alert" hidden></p>
-              <button class="button button-primary button-wide" id="generateImage" type="button">Criar imagem com IA</button>
+              <button
+                class="button button-primary button-wide"
+                id="generateImage"
+                type="button"
+              >
+                Criar imagem com IA
+              </button>
             </section>
           </div>
-          <div class="modal-actions"><button class="button button-outline" id="masterDone" type="button">Voltar à área principal</button></div>
+          <div class="modal-actions">
+            <button class="button button-outline" id="masterDone" type="button">
+              Voltar à área principal
+            </button>
+          </div>
         </div>
       </section>
     </div>
