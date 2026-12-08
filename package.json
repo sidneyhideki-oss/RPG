@@ -1,0 +1,22 @@
+{
+  "name": "mares-e-lendas-rpg",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RPG original de aventura pirata, com chat e permissões em tempo real.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "nodemailer": "^10.6.4",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
+  }
+}
